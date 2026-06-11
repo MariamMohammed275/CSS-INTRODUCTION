@@ -1,0 +1,1 @@
+- Yes. I used the **p:last-of-type** because the second paragraph is the last <p> element on the page

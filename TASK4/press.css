@@ -1,0 +1,27 @@
+body{
+    background: color #f7f4ef; 
+    color: hsl(120,10%,18%);
+    font-family:" Source San Pro"sans-serif;
+}
+h1{
+    font-family: "Playfair Display"sans-serif;
+    color: hsl(225,55%,12%);
+    text-align: center;
+    text-decoration: underline;
+}
+h2{
+    font-weight:bold ;
+    text-align: center;
+    color: mediumgray;
+}
+h3{
+    color: hsl(225,60%,14%);
+}
+p{
+    line-height: 1.8;
+    letter-spacing: 0.3px;
+    font-size: 18px;
+}
+p:first-of-type{
+    word-spacing: 2px;
+}

@@ -1,0 +1,25 @@
+body{
+    background-color: #e8f4f8;
+}
+h1{
+    color: hsl(30,41%,18%);
+    font-size: 36px;
+    text-decoration: underline;
+    font-weight: bold;
+    align-items: center;
+}
+h2{
+    align-items: center;
+    font-style: italic;
+    color: gray;
+    font-weight: normal;
+}
+p{
+    line-height: 1.7;
+    color: rgb(57,37,20);
+    font-size: 16px;
+    letter-spacing: 0.5px;
+}
+p:last-of-type{
+    word-spacing: 4px;
+}
